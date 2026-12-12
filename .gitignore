@@ -1,0 +1,9 @@
+# Local runtime created by prepare_database.py and the bot
+retusher_bot.db
+retusher_bot.db-journal
+photos/
+
+# Python 2 bytecode
+*.pyc
+*.pyo
+__pycache__/
